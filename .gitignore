@@ -1,0 +1,29 @@
+# Build & compiled files
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Eclipse IDE
+.settings/
+.classpath
+.project
+.metadata/
+
+# IntelliJ IDEA (for future Spring Boot projects)
+.idea/
+*.iml
+out/
+
+# Secrets & environment variables
+.env
+*.local.properties
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.bak
